@@ -16,7 +16,7 @@ It demonstrates essential networking concepts and services including VLANs, DHCP
 ---
 
 ## 🔹 Network Topology
-![Topology Screenshot](screenshots/topology.png)
+![Topology Screenshot](screenshots/NetworkTopology.png)
 
 - **Green Network (192.168.1.0/24)** → VLAN10 (Sales), VLAN20 (IT)  
 - **Yellow Network (192.168.2.0/24)** → DHCP & DNS servers  
@@ -26,28 +26,12 @@ It demonstrates essential networking concepts and services including VLANs, DHCP
 ---
 
 ## 🔹 Files
-- `The Network Project2.pdf` → Project documentation (full report with configs & screenshots)  
-- `lab.pkt` → Packet Tracer file  
-- `screenshots/` → Screenshots of topology, configs, and testing  
-
----
-
-## 🔹 How to Use
-1. Download the `.pkt` file and open it in Cisco Packet Tracer.  
-2. Test connectivity between PCs in different VLANs.  
-3. Check DHCP & DNS configuration.  
-4. Verify ACL rules (host 192.168.1.2 blocked from Yellow network).  
-
----
-
-## 🔹 Future Improvements
-- Add NAT for internet access  
-- Integrate ASA Firewall  
-- Setup Syslog/Monitoring for traffic logs  
+- `The Network Project2.pdf` → Project documentation (full report with configs & screenshots)   
+- `screenshots/` → Screenshot of topology 
 
 ---
 
 ## 👨‍💻 Author
-**Your Name**  
-- LinkedIn: [Your LinkedIn Profile](#)  
-- GitHub: [Your GitHub Profile](#)
+**MAZEN BAYOUMI**  
+- LinkedIn: [https://www.linkedin.com/in/mazen-mohamed-134844366](#)  
+- GitHub: [](#)
