@@ -16,7 +16,7 @@ It demonstrates essential networking concepts and services including VLANs, DHCP
 ---
 
 ## 🔹 Network Topology
-![Topology Screenshot](screenshots/NetworkTopology.png)
+![Topology Screenshot](NetworkTopology.png)
 
 - **Green Network (192.168.1.0/24)** → VLAN10 (Sales), VLAN20 (IT)  
 - **Yellow Network (192.168.2.0/24)** → DHCP & DNS servers  
